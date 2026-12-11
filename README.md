@@ -1,71 +1,36 @@
 <div align="center">
 
-# Hi, I'm X 👋
-
-**Computer Science & Business student · I ship apps, tools and AI experiments**
-
-<a href="https://aguashah.github.io/beat-it/"><img src="https://img.shields.io/badge/▶_Live_demo-Beat_It-ff5ad9?style=for-the-badge&labelColor=040914" alt="Live demo: Beat It"></a>
-<a href="https://aguashah.github.io/demos/"><img src="https://img.shields.io/badge/▶_All_demos-try_everything-3ef0ff?style=for-the-badge&labelColor=040914" alt="All demos"></a>
+<a href="https://aguashah.github.io/demos/"><img src="assets/hero.svg" width="100%" alt="aguashah: ships apps, tools and AI experiments. Click to try every demo."></a>
 
 <img src="https://skillicons.dev/icons?i=swift,ts,react,electron,vite,js,python,html,css,git,apple&theme=dark" alt="Tech stack" />
 
 </div>
 
----
-
 ### How I build
 
 I take an idea from **spec → working product → real use**. Most of my projects are built *with* AI ([Claude](https://claude.ai)) as a pair programmer: I own the product decisions, the architecture brief, the testing on real devices and the documentation, and I'm upfront about it. Every repo is labelled **🤖 vibecoded** or **✍️ hand-coded**, so you always know who wrote the code.
 
-Products follow an open-core model: every product has a free demo you can try, and the code of the commercial ones (Beat It, KJX, Lala, Trenza) is private. Tools, widgets and libraries are open source.
+Products follow an open-core model: every product has a free demo you can try, and the code of the commercial ones is private. Tools, widgets and libraries are open source.
 
----
+### 🧭 Pick a ship
 
-### ⭐ Featured
+<p align="center">
+<a href="https://aguashah.github.io/beat-it/"><img src="assets/card-beat-it.svg" width="32%" alt="Beat It: music production course, free demo"></a>
+<a href="https://aguashah.github.io/kjx/"><img src="assets/card-kjx.svg" width="32%" alt="KJX: treasure-hunting 3D globe, free demo"></a>
+<a href="https://aguashah.github.io/lala/"><img src="assets/card-lala.svg" width="32%" alt="Lala: iPhone app to learn Lingala"></a>
+<a href="https://aguashah.github.io/trenza/"><img src="assets/card-trenza.svg" width="32%" alt="Trenza: iPhone app to learn braiding"></a>
+<a href="https://aguashah.github.io/widgets/"><img src="assets/card-widgets.svg" width="32%" alt="Retro desktop widget suite, live in the browser"></a>
+<a href="https://github.com/aguashah/being-first-dollar-race"><img src="assets/card-being.svg" width="32%" alt="Being: AI agents race to the first dollar"></a>
+</p>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-#### 🎹 [Beat It](https://aguashah.github.io/beat-it/)
-A Codecademy-style course for **music production**: 25 genre courses, ~1,700 lessons, a step sequencer, piano roll, ear training and MIDI export. Every sound is synthesized in code.
-<br><br>
-<a href="https://aguashah.github.io/beat-it/"><b>▶ Try the free demo</b></a> (2 full courses) · full version for web, macOS & Windows
-<br><sub>Electron · React · TypeScript · Vite · Tone.js</sub>
-
-</td>
-<td width="50%" valign="top">
-
-#### 🌍 [KJX](https://aguashah.github.io/kjx/)
-A treasure-hunting **3D globe**: 50k+ shipwrecks, plane crashes and lost hoards merged from Wikidata, NOAA, OpenStreetMap and a hand-curated set, with a coordinate-verification step and 80+ historical globes.
-<br><br>
-<a href="https://aguashah.github.io/kjx/"><b>▶ Open the globe</b></a> (demo with 488 sites)
-<br><sub>Electron · CesiumJS · Vite · Node data pipeline</sub>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-#### 🤖 [Being: the race for the first dollar](https://github.com/aguashah/being-first-dollar-race)
-An **autonomous-agent experiment**: a team of local open-weight models (Ollama) races a cloud agent to the first $1 of verified income, under strict honesty rules. Documented openly, including the fact that nobody has won yet.
-<br><br>
-<sub>Multi-agent systems · Ollama · Qwen3 / Llama · scheduling</sub>
-
-</td>
-<td width="50%" valign="top">
-
-#### 🖥️ [Retro-terminal widget suite](https://aguashah.github.io/widgets/)
-**16 macOS desktop widgets** sharing one design system: productivity tools, games (including DOOM compiled to WebAssembly) and a menu-bar settings app with 16 themes × 8 styles.
-<br><br>
-<a href="https://aguashah.github.io/widgets/"><b>▶ Try all 15 live in the browser</b></a>
-<br><sub>JSX · Python backends · WebAssembly · Übersicht</sub>
-
-</td>
-</tr>
-</table>
-
----
+<p align="center"><sub>
+<b>Beat It</b> <a href="https://github.com/aguashah/beat-it-showcase">repo</a> ·
+<b>KJX</b> <a href="https://github.com/aguashah/kjx-showcase">repo</a> ·
+<b>Lala</b> <a href="https://github.com/aguashah/lala-showcase">repo</a> ·
+<b>Trenza</b> <a href="https://github.com/aguashah/trenza-showcase">repo</a> ·
+<b>Widgets</b> <a href="https://github.com/aguashah/widgetctl">repo</a> ·
+<b>Lingala TTS</b> <a href="https://aguashah.github.io/lingala-tts/">demo</a>
+</sub></p>
 
 ### 📱 iOS apps
 
@@ -121,6 +86,8 @@ Native SwiftUI apps, Duolingo-style lesson paths, no backend. Tested on my own i
 </details>
 
 ---
+
+<a href="https://aguashah.github.io/demos/"><img src="assets/footer.svg" width="100%" alt="Thanks for sailing by"></a>
 
 <div align="center">
 <sub>Built with Claude · open-core: free demos, private cores</sub>
