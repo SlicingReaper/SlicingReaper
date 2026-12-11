@@ -2,39 +2,27 @@
 
 <a href="https://aguashah.github.io/demos/"><img src="assets/hero.svg" width="100%" alt="aguashah: ships apps, tools and AI experiments. Click to try every demo."></a>
 
-<img src="https://skillicons.dev/icons?i=swift,ts,react,electron,vite,js,python,html,css,git,apple&theme=dark" alt="Tech stack" />
+I build apps, tools and AI experiments with AI as my pair programmer.<br>
+Every product has a free demo. Commercial code stays private, tools are open source.
+
+<img src="https://skillicons.dev/icons?i=swift,ts,react,electron,vite,python,git,apple&theme=dark" alt="Tech stack" />
 
 </div>
-
-### How I build
-
-I take an idea from **spec → working product → real use**. Most of my projects are built *with* AI ([Claude](https://claude.ai)) as a pair programmer: I own the product decisions, the architecture brief, the testing on real devices and the documentation, and I'm upfront about it. Every repo is labelled **🤖 vibecoded** or **✍️ hand-coded**, so you always know who wrote the code.
-
-Products follow an open-core model: every product has a free demo you can try, and the code of the commercial ones is private. Tools, widgets and libraries are open source.
 
 ### 🧭 Pick a ship
 
 <p align="center">
 <a href="https://aguashah.github.io/beat-it/"><img src="assets/card-beat-it.svg" width="32%" alt="Beat It: music production course, free demo"></a>
 <a href="https://aguashah.github.io/kjx/"><img src="assets/card-kjx.svg" width="32%" alt="KJX: treasure-hunting 3D globe, free demo"></a>
+<a href="https://aguashah.github.io/widgets/"><img src="assets/card-widgets.svg" width="32%" alt="Retro desktop widget suite, live in the browser"></a>
 <a href="https://aguashah.github.io/lala/"><img src="assets/card-lala.svg" width="32%" alt="Lala: iPhone app to learn Lingala"></a>
 <a href="https://aguashah.github.io/trenza/"><img src="assets/card-trenza.svg" width="32%" alt="Trenza: iPhone app to learn braiding"></a>
-<a href="https://aguashah.github.io/widgets/"><img src="assets/card-widgets.svg" width="32%" alt="Retro desktop widget suite, live in the browser"></a>
 <a href="https://github.com/aguashah/being-first-dollar-race"><img src="assets/card-being.svg" width="32%" alt="Being: AI agents race to the first dollar"></a>
 </p>
 
-<p align="center"><sub>
-<b>Beat It</b> <a href="https://github.com/aguashah/beat-it-showcase">repo</a> ·
-<b>KJX</b> <a href="https://github.com/aguashah/kjx-showcase">repo</a> ·
-<b>Lala</b> <a href="https://github.com/aguashah/lala-showcase">repo</a> ·
-<b>Trenza</b> <a href="https://github.com/aguashah/trenza-showcase">repo</a> ·
-<b>Widgets</b> <a href="https://github.com/aguashah/widgetctl">repo</a> ·
-<b>Lingala TTS</b> <a href="https://aguashah.github.io/lingala-tts/">demo</a>
-</sub></p>
-
-### 📱 iOS apps
-
-Native SwiftUI apps, Duolingo-style lesson paths, no backend. Tested on my own iPhone.
+<details>
+<summary><b>📱 All iPhone apps</b></summary>
+<br>
 
 | App | What it does |
 |:--|:--|
@@ -44,12 +32,10 @@ Native SwiftUI apps, Duolingo-style lesson paths, no backend. Tested on my own i
 | 🌊 [**Deep**](https://github.com/aguashah/deep) | Breath-hold training: CO₂/O₂ tables, timed holds and dive science in 72 lessons |
 | 💇 [**Trenza**](https://aguashah.github.io/trenza/) | Learn to braid, from your first three-strand braid to full cornrow patterns |
 
-<sub>Swift · SwiftUI · SwiftData · XcodeGen</sub>
-
----
+</details>
 
 <details>
-<summary><b>🖥️ All 16 desktop widgets</b> (click to expand)</summary>
+<summary><b>🖥️ All 16 desktop widgets</b></summary>
 <br>
 
 | Widget | What |
@@ -74,21 +60,13 @@ Native SwiftUI apps, Duolingo-style lesson paths, no backend. Tested on my own i
 </details>
 
 <details>
-<summary><b>✍️ Hand-coded</b></summary>
+<summary><b>🤖 How I work</b></summary>
 <br>
 
-| Project | What |
-|:--|:--|
-| [**aguashah.github.io**](https://github.com/aguashah/aguashah.github.io) | My first web project (2024), hand-written HTML on GitHub Pages |
-
-<sub>More hand-written work is coming from my university programming courses.</sub>
+I take an idea from **spec → working product → real use**, building *with* AI ([Claude](https://claude.ai)) as a pair programmer. I own the product decisions, the architecture, the testing on real devices and the docs. Every repo is labelled **🤖 vibecoded** or **✍️ hand-coded**, so you always know who wrote the code. Hand-coded so far: [aguashah.github.io](https://github.com/aguashah/aguashah.github.io), more coming from my university programming courses.
 
 </details>
 
----
+<br>
 
 <a href="https://aguashah.github.io/demos/"><img src="assets/footer.svg" width="100%" alt="Thanks for sailing by"></a>
-
-<div align="center">
-<sub>Built with Claude · open-core: free demos, private cores</sub>
-</div>
