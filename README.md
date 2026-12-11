@@ -5,7 +5,7 @@
 **Computer Science & Business student · I ship apps, tools and AI experiments**
 
 <a href="https://slicingreaper.github.io/beat-it/"><img src="https://img.shields.io/badge/▶_Live_demo-Beat_It-ff5ad9?style=for-the-badge&labelColor=040914" alt="Live demo: Beat It"></a>
-<a href="https://slicingreaper.github.io/demos/"><img src="https://img.shields.io/badge/All_demos-4_products-3ef0ff?style=for-the-badge&labelColor=040914" alt="All product demos"></a>
+<a href="https://slicingreaper.github.io/demos/"><img src="https://img.shields.io/badge/▶_All_demos-try_everything-3ef0ff?style=for-the-badge&labelColor=040914" alt="All demos"></a>
 
 <img src="https://skillicons.dev/icons?i=swift,ts,react,electron,vite,js,python,html,css,git,apple&theme=dark" alt="Tech stack" />
 
@@ -55,10 +55,11 @@ An **autonomous-agent experiment**: a team of local open-weight models (Ollama) 
 </td>
 <td width="50%" valign="top">
 
-#### 🖥️ [Retro-terminal widget suite](https://github.com/SlicingReaper/vibecoded)
+#### 🖥️ [Retro-terminal widget suite](https://slicingreaper.github.io/widgets/)
 **16 macOS desktop widgets** sharing one design system: productivity tools, games (including DOOM compiled to WebAssembly) and a menu-bar settings app with 16 themes × 8 styles.
 <br><br>
-<sub>JSX · Python backends · WebAssembly · Übersicht</sub>
+<a href="https://slicingreaper.github.io/widgets/"><b>▶ Try all 15 live in the browser</b></a>
+<br><sub>JSX · Python backends · WebAssembly · Übersicht</sub>
 
 </td>
 </tr>
