@@ -1,6 +1,8 @@
 <a href="https://aguashah.github.io/demos/"><img src="assets/hero.svg" width="100%" alt="aguashah: ships apps, tools and AI experiments. Click to try every demo."></a>
 
-<img src="assets/about.svg" width="100%" alt="Building apps, tools and AI experiments with AI as my pair programmer. Every product has a free demo; cores private, tools open. Swift, TypeScript, React, Electron, Python, WebAssembly, Vite.">
+<img src="assets/h-about.svg" width="100%" alt="About me">
+
+<img src="assets/about.svg" width="100%" alt="I am a Business Informatics student who ships products. Learning to really code, beyond vibe coding. Goal: a software engineering role. Building iPhone apps, desktop tools, widgets and AI agents. Now: hand-coding uni projects and an AI agent experiment. Skills: Swift, TypeScript, React, Electron, Python, WebAssembly, Vite.">
 
 <img src="assets/h-ships.svg" width="100%" alt="Pick a ship">
 
